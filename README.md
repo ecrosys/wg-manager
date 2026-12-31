@@ -2,7 +2,7 @@
 
 A small Python 3 command-line tool for administering peers on an existing Linux WireGuard `wg0` interface. It uses only the Python standard library and the official `wg` command. The current command output and confirmation prompts are in Spanish.
 
-[Documentación en español](README-wg-manager.md)
+[Documentación en español](README.es.md)
 
 ## Features
 
