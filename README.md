@@ -1,6 +1,6 @@
 # WireGuard peer manager
 
-A small Python 3 command-line tool for administering peers on an existing Linux WireGuard `wg0` interface. It uses only the Python standard library and the official `wg` command. The current command output and confirmation prompts are in Spanish.
+A small Python 3 command-line tool for administering peers on an existing Linux WireGuard `wg0` interface. It uses only the Python standard library and the official `wg` command. Use `wg_manager.py` for English output or `wg_manager_es.py` for Spanish output.
 
 [Documentación en español](README.es.md)
 
@@ -35,4 +35,4 @@ sudo python3 wg_manager.py delete phone-new
 sudo python3 wg_manager.py expire
 ```
 
-`add` and `delete` ask for confirmation; enter `s` to confirm. `expire` is noninteractive and revokes all managed users whose expiration date is earlier than the current UTC date. A date remains valid through the end of that UTC day. Expiration occurs only when `expire` runs; the tool does not install a scheduled task. `active` means enabled, not necessarily connected. Deleting a local profile does not remove copies already delivered to a client.
+`add` and `delete` ask for confirmation; enter `y` or `yes` to confirm in the English version. In the Spanish version, enter `s`, `si` or `sí`. `expire` is noninteractive and revokes all managed users whose expiration date is earlier than the current UTC date. A date remains valid through the end of that UTC day. Expiration occurs only when `expire` runs; the tool does not install a scheduled task. `active` means enabled, not necessarily connected. Deleting a local profile does not remove copies already delivered to a client.
