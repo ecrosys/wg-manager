@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gestor local de peers WireGuard. Consulte README-wg-manager.md antes de usar."""
+"""Gestor local de peers WireGuard. Consulte README.es.md antes de usar."""
 import argparse
 import datetime as dt
 import fcntl
