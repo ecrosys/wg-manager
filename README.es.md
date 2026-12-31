@@ -1,6 +1,6 @@
 # Gestor de peers WireGuard
 
-Herramienta de línea de comandos en Python 3 para administrar peers de una interfaz WireGuard `wg0` existente en Linux. Utiliza únicamente la biblioteca estándar de Python y el comando oficial `wg`.
+Herramienta de línea de comandos en Python 3 para administrar peers de una interfaz WireGuard `wg0` existente en Linux. Utiliza únicamente la biblioteca estándar de Python y el comando oficial `wg`. Use `wg_manager_es.py` para mensajes en español o `wg_manager.py` para mensajes en inglés.
 
 [English documentation](README.md)
 
@@ -26,13 +26,13 @@ Los cambios de peers se aplican a la interfaz activa y se guardan en `wg0.conf`.
 Sustituya `vpn.example.com:443` y los DNS por valores apropiados para su servidor. Son ejemplos, no configuraciones listas para usar.
 
 ```sh
-sudo python3 wg_manager.py list
-sudo python3 wg_manager.py pool
-sudo python3 wg_manager.py add telefono --endpoint vpn.example.com:443 --dns 1.1.1.1,2606:4700:4700::1111 --description 'Teléfono de ejemplo' --expires 2030-12-31
-sudo python3 wg_manager.py update telefono --name telefono-nuevo --description 'Descripción actualizada' --expires 2031-06-30
-sudo python3 wg_manager.py update telefono-nuevo --expires ''
-sudo python3 wg_manager.py delete telefono-nuevo
-sudo python3 wg_manager.py expire
+sudo python3 wg_manager_es.py list
+sudo python3 wg_manager_es.py pool
+sudo python3 wg_manager_es.py add telefono --endpoint vpn.example.com:443 --dns 1.1.1.1,2606:4700:4700::1111 --description 'Teléfono de ejemplo' --expires 2030-12-31
+sudo python3 wg_manager_es.py update telefono --name telefono-nuevo --description 'Descripción actualizada' --expires 2031-06-30
+sudo python3 wg_manager_es.py update telefono-nuevo --expires ''
+sudo python3 wg_manager_es.py delete telefono-nuevo
+sudo python3 wg_manager_es.py expire
 ```
 
-`add` y `delete` piden confirmación; escriba `s` para aceptar. `expire` no es interactivo y revoca a todos los usuarios administrados cuya fecha de expiración sea anterior a la fecha UTC actual. La fecha indicada es válida hasta el final de ese día UTC. La revocación solo ocurre cuando se ejecuta `expire`; el programa no instala una tarea programada. `active` significa habilitado, no necesariamente conectado. Eliminar un perfil local no borra las copias ya entregadas al cliente.
+`add` y `delete` piden confirmación; escriba `s`, `si` o `sí` en la versión española. En la versión inglesa, use `y` o `yes`. `expire` no es interactivo y revoca a todos los usuarios administrados cuya fecha de expiración sea anterior a la fecha UTC actual. La fecha indicada es válida hasta el final de ese día UTC. La revocación solo ocurre cuando se ejecuta `expire`; el programa no instala una tarea programada. `active` significa habilitado, no necesariamente conectado. Eliminar un perfil local no borra las copias ya entregadas al cliente.
